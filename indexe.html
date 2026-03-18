@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luciane Beauty Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#resultats">Résultats</a>
+    <div class="nav-logo">✨ Luciane Beauty</div>
+    <div class="nav-liens">
+      <a href="#produits">Produits</a>
+      <a href="#types-peau">Types de peau</a>
+      <a href="#localisation">Localisation</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-panier" onclick="ouvrirPanier()">
+      <i class="fas fa-shopping-bag"></i>
+      <span id="compteur-panier">0</span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-contenu">
+      <h1>✨ Luciane Beauty Shop</h1>
+      <p>Produits de beauté 100% naturels pour toutes les peaux</p>
+      <p class="hero-lieu"><i class="fas fa-map-marker-alt"></i> Yaoundé, Quartier Barrière</p>
+      <a href="#produits" class="btn-hero">Voir nos produits</a>
+    </div>
+  </section>
+
+  <!-- Bannière naturel -->
+  <section class="banniere-naturel">
+    <div class="banniere-item">🌿 100% Naturel</div>
+    <div class="banniere-item">🌸 Pour toutes les peaux</div>
+    <div class="banniere-item">✅ Qualité garantie</div>
+    <div class="banniere-item">🚚 Livraison à Yaoundé</div>
+  </section>
+
+  <!-- Produits -->
+  <section class="produits" id="produits">
+    <h2>Nos Produits Naturels</h2>
+    <p class="sous-titre">Tous nos produits sont fabriqués à base d'ingrédients naturels</p>
+    <div class="grille-produits">
+
+      <div class="carte-produit">
+        <div class="produit-image">🌹</div>
+        <div class="badge-naturel">Naturel</div>
+        <h3>Crème Rose</h3>
+        <p>Hydratante et apaisante — toutes peaux</p>
+        <div class="prix">5 000 FCFA</div>
+        <button onclick="ajouterPanier('Crème Rose', 5000)">
+          <i class="fas fa-cart-plus"></i> Ajouter
+        </button>
+      </div>
+
+      <div class="carte-produit">
+        <div class="produit-image">💄</div>
+        <div class="badge-naturel">Naturel</div>
+        <h3>Rouge à Lèvres</h3>
+        <p>Longue tenue et brillant naturel</p>
+        <div class="prix">3 500 FCFA</div>
+        <button onclick="ajouterPanier('Rouge à Lèvres', 3500)">
+          <i class="fas fa-cart-plus"></i> Ajouter
+        </button>
+      </div>
+
+      <div class="carte-produit">
+        <div class="produit-image">🧴</div>
+        <div class="badge-naturel">Naturel</div>
+        <h3>Sérum Éclat</h3>
+        <p>Anti-taches et lumineux</p>
+        <div class="prix">8 000 FCFA</div>
+        <button onclick="ajouterPanier('Sérum Éclat', 8000)">
+          <i class="fas fa-cart-plus"></i> Ajouter
+        </button>
+      </div>
+
+      <div class="carte-produit">
+        <div class="produit-image">🌸</div>
+        <div class="badge-naturel">Naturel</div>
+        <h3>Parfum Floral</h3>
+        <p>Senteur douce et féminine</p>
+        <div class="prix">12 000 FCFA</div>
+        <button onclick="ajouterPanier('Parfum Floral', 12000)">
+          <i class="fas fa-cart-plus"></i> Ajouter
+        </button>
+      </div>
+
+      <div class="carte-produit">
+        <div class="produit-image">🧖</div>
+        <div class="badge-naturel">Naturel</div>
+        <h3>Masque Visage</h3>
+        <p>Purifiant et hydratant</p>
+        <div class="prix">4 500 FCFA</div>
+        <button onclick="ajouterPanier('Masque Visage', 4500)">
+          <i class="fas fa-cart-plus"></i> Ajouter
+        </button>
+      </div>
+
+      <div class="carte-produit">
+        <div class="produit-image">💅</div>
+        <div class="badge-naturel">Naturel</div>
+        <h3>Vernis à Ongles</h3>
+        <p>Couleurs tendance sans produits chimiques</p>
+        <div class="prix">2 000 FCFA</div>
+        <button onclick="ajouterPanier('Vernis à Ongles', 2000)">
+          <i class="fas fa-cart-plus"></i> Ajouter
+        </button>
+      </div>
+
+      <div class="carte-produit">
+        <div class="produit-image">🫚</div>
+        <div class="badge-naturel">Naturel</div>
+        <h3>Huile de Coco</h3>
+        <p>Hydratation profonde corps et cheveux</p>
+        <div class="prix">6 000 FCFA</div>
+        <button onclick="ajouterPanier('Huile de Coco', 6000)">
+          <i class="fas fa-cart-plus"></i> Ajouter
+        </button>
+      </div>
+
+      <div class="carte-produit">
+        <div class="produit-image">🌿</div>
+        <div class="badge-naturel">Naturel</div>
+        <h3>Savon au Karité</h3>
+        <p>Nourrit et protège la peau</p>
+        <div class="prix">2 500 FCFA</div>
+        <button onclick="ajouterPanier('Savon au Karité', 2500)">
+          <i class="fas fa-cart-plus"></i> Ajouter
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Types de peau -->
+  <section class="types-peau" id="types-peau">
+    <h2>Produits selon ton type de peau</h2>
+    <p class="sous-titre">Trouve les produits adaptés à ta peau</p>
+    <div class="grille-peau">
+
+      <div class="carte-peau">
+        <div class="peau-icon">💧</div>
+        <h3>Peau Sèche</h3>
+        <ul>
+          <li>Crème Rose hydratante</li>
+          <li>Huile de Coco</li>
+          <li>Savon au Karité</li>
+        </ul>
+      </div>
+
+      <div class="carte-peau">
+        <div class="peau-icon">✨</div>
+        <h3>Peau Grasse</h3>
+        <ul>
+          <li>Masque Visage purifiant</li>
+          <li>Sérum Éclat anti-taches</li>
+          <li>Savon au Karité</li>
+        </ul>
+      </div>
+
+      <div class="carte-peau">
+        <div class="peau-icon">🌸</div>
+        <h3>Peau Mixte</h3>
+        <ul>
+          <li>Sérum Éclat</li>
+          <li>Masque Visage</li>
+          <li>Crème Rose</li>
+        </ul>
+      </div>
+
+      <div class="carte-peau">
+        <div class="peau-icon">🌿</div>
+        <h3>Peau Sensible</h3>
+        <ul>
+          <li>Crème Rose apaisante</li>
+          <li>Savon au Karité doux</li>
+          <li>Huile de Coco pure</li>
+        </ul>
+      </div>
+
+      <div class="carte-peau">
+        <div class="peau-icon">👑</div>
+        <h3>Peau Noire et Métissée</h3>
+        <ul>
+          <li>Sérum Éclat anti-taches</li>
+          <li>Huile de Coco</li>
+          <li>Masque Visage</li>
+          <li>Savon au Karité</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+  <!-- Section Avant/Après -->
+<section class="avant-apres" id="resultats">
+  <h2>Résultats de nos clientes</h2>
+  <p class="sous-titre">Des transformations réelles avec nos produits 100% naturels</p>
+
+  <div class="grille-avant-apres">
+
+    <div class="carte-avant-apres">
+      <img src="images/resultat1.jpg" alt="Résultat cliente 1">
+      <p class="temoignage">"Les produits naturels de Luciane ont transformé ma peau !"</p>
+    </div>
+
+    <div class="carte-avant-apres">
+      <img src="images/resultat2.jpg" alt="Résultat cliente 2">
+      <p class="temoignage">"Je recommande vivement la crème rose hydratante !"</p>
+    </div>
+
+    <div class="carte-avant-apres">
+      <img src="images/resultat3.jpg" alt="Résultat cliente 3">
+      <p class="temoignage">"Le sérum éclat a fait disparaître mes taches en 2 semaines !"</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Localisation -->
+  <section class="localisation" id="localisation">
+    <h2>Où nous trouver</h2>
+    <p class="sous-titre">Viens nous rendre visite à Yaoundé</p>
+    <div class="localisation-contenu">
+      <div class="localisation-info">
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Adresse</h4>
+            <p>Quartier Barrière, Yaoundé, Cameroun</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <h4>Horaires</h4>
+            <p>Lundi — Samedi : 8h00 - 18h00</p>
+            <p>Dimanche : 10h00 - 14h00</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-truck"></i>
+          <div>
+            <h4>Livraison</h4>
+            <p>Livraison disponible à Yaoundé</p>
+            <p>Contacte-nous pour plus d'infos</p>
+          </div>
+        </div>
+      </div>
+      <div class="localisation-carte">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63743.46!2d11.5021!3d3.8480!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x108bcf00a5e8e2d9%3A0x4c1e5b4e6c3e7a1!2sYaound%C3%A9!5e0!3m2!1sfr!2scm!4v1"
+          width="100%" height="300"
+          style="border:0; border-radius:12px;"
+          allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contacte-nous</h2>
+    <p class="sous-titre">On est disponible pour toutes tes questions</p>
+    <div class="contact-cards">
+
+      <a href="https://wa.me/237694144541" target="_blank" class="contact-card whatsapp">
+        <i class="fab fa-whatsapp"></i>
+        <h4>WhatsApp</h4>
+        <p>694 144 541</p>
+        <span>Envoie un message</span>
+      </a>
+
+      <a href="tel:+237657598253" class="contact-card appel">
+        <i class="fas fa-phone"></i>
+        <h4>Appel</h4>
+        <p>657 598 253</p>
+        <span>Appelle-nous</span>
+      </a>
+
+      <div class="contact-card paiement">
+        <i class="fas fa-mobile-alt"></i>
+        <h4>Paiement Mobile</h4>
+        <p>MTN MoMo & Orange Money</p>
+        <span>Paiement sécurisé</span>
+      </div>
+
+    </div>
+  </section>
+  <!-- Réseaux sociaux -->
+<div class="reseaux-sociaux">
+  <h3>Suivez-nous sur les réseaux</h3>
+  <div class="reseaux-liens">
+
+    <a href="https://www.tiktok.com/@lucressemk" target="_blank" class="reseau-btn tiktok">
+      <i class="fab fa-tiktok"></i>
+      <span>TikTok</span>
+      <small>@lucressemk</small>
+    </a>
+
+    <a href="https://www.instagram.com/lucresse mk" target="_blank" class="reseau-btn instagram">
+      <i class="fab fa-instagram"></i>
+      <span>Instagram</span>
+      <small>@lucresse mk</small>
+    </a>
+
+  </div>
+</div>
+
+  <!-- Panier -->
+  <div class="panier-overlay" id="panier-overlay" onclick="fermerPanier()"></div>
+  <div class="panier" id="panier">
+    <div class="panier-header">
+      <h3>Mon Panier</h3>
+      <button onclick="fermerPanier()">✕</button>
+    </div>
+    <div class="panier-items" id="panier-items">
+      <p class="panier-vide">Ton panier est vide</p>
+    </div>
+    <div class="panier-total">
+      <strong>Total : <span id="total">0</span> FCFA</strong>
+    </div>
+    <button class="btn-commander" onclick="commander()">
+      Commander maintenant
+    </button>
+  </div>
+
+  <!-- Modal commande -->
+  <div class="modal" id="modal-commande">
+    <div class="modal-contenu">
+      <h3>Finaliser la commande</h3>
+      <div class="champ">
+        <label>Ton nom complet</label>
+        <input type="text" id="cmd-nom" placeholder="Ton nom...">
+      </div>
+      <div class="champ">
+        <label>Ton numéro de téléphone</label>
+        <input type="tel" id="cmd-tel" placeholder="Ex: 6XXXXXXXX">
+      </div>
+      <div class="champ">
+        <label>Ton adresse de livraison</label>
+        <input type="text" id="cmd-adresse" placeholder="Quartier, ville...">
+      </div>
+      <div class="champ">
+        <label>Mode de paiement</label>
+        <select id="cmd-paiement">
+          <option>MTN Mobile Money</option>
+          <option>Orange Money</option>
+          <option>Paiement à la livraison</option>
+        </select>
+      </div>
+      <div class="modal-total">
+        Total : <strong id="modal-total">0</strong> FCFA
+      </div>
+      <div class="modal-boutons">
+        <button class="btn-annuler" onclick="fermerModal()">Annuler</button>
+        <button class="btn-confirmer" onclick="confirmerCommande()">Confirmer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-contenu">
+      <div class="footer-logo">✨ Luciane Beauty Shop</div>
+      <p>Produits de beauté 100% naturels — Yaoundé, Quartier Barrière</p>
+      <div class="footer-contact">
+        <span><i class="fab fa-whatsapp"></i> 694 144 541</span>
+        <span><i class="fas fa-phone"></i> 657 598 253</span>
+      </div>
+      <p class="footer-copy">© 2026 Luciane Beauty Shop — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
